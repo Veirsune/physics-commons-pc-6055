@@ -1,6 +1,6 @@
 # PC-116 · How large can a short-distance imprint on inflation be?
 
-[Physics Commons question](https://openrsi.foundation/openrsi-physics/#commons/p/PC-116) · [Theory and proofs](Theory.pdf) · [中文报告](PC-116.pdf) · [Prior work and novelty](NOVELTY.md) · [Research index](../README.md)
+[Physics Commons question](https://openrsi.foundation/openrsi-physics/#commons/p/PC-116) · [Illustrated report](PC-116.pdf) · [Theory and proofs](Theory.pdf) · [Prior work and novelty](NOVELTY.md) · [Research index](../README.md)
 
 **Partial result, 16 December 2026.** In a power-law background, a fixed positive dispersion profile with compact support for its modification decouples at high scale separation. A tuned sequence can keep a finite peak even when the first local adiabatic diagnostic vanishes. Finite resolution and a bound on excitation energy constrain that peak in different ways.
 
@@ -32,9 +32,9 @@ The [22 original checks](results/checks.json) and [8 moving-slice checks](result
 
 ## Reading guide
 
-- [English derivation](PROOF.md) and [Chinese summary](REPORT.zh.md)
-- [Numerical protocol](NUMERICS.md), [research plan](PLAN.zh.md), [work log](log.md) and [redacted tool record](trace/)
+- [Report source](REPORT.md), [full derivation](PROOF.md) and [OpenRSI submission](https://github.com/OpenRSI-Foundation/physics-commons/issues/1335)
+- [Numerical protocol](NUMERICS.md), [research plan](PLAN.md), [work log](log.md) and [redacted tool record](trace/)
 - [Literature notes](LITERATURE.md) including [Martin & Brandenberger](https://arxiv.org/abs/hep-th/0005209), [Niemeyer & Parentani](https://arxiv.org/abs/astro-ph/0101451), [Adshead & Hu](https://arxiv.org/abs/1402.1677) and [Garay et al.](https://doi.org/10.1103/PhysRevD.109.123534)
-- Optional typesetting with `bash code/report.sh` needs Pandoc, XeLaTeX, Latin Modern Math and Noto Serif/Sans CJK SC. The PDFs are included.
+- Optional typesetting with `bash code/report.sh` needs Pandoc, XeLaTeX, Latin Modern fonts and the TeX packages listed in [report.tex](code/report.tex) and [english.tex](code/english.tex). Both PDFs are included.
 
 OpenAI Codex (GPT-6) assisted with derivation, literature review, implementation, validation and writing. The tool record contains selected calls and outputs.

@@ -1,34 +1,36 @@
-# 文献和题库记录
+# Literature and problem selection
 
-首次检索截至 2026-12-12 UTC。12 月 16 日的复核见 [NOVELTY.md](NOVELTY.md)。以下列出核对过的论文和具体用途。预印本按 arXiv 版本理解，可能与最终发表版不同。没有完成系统综述或优先权审定。
+The initial search closed on 12 December 2026 UTC. The [16 December review](NOVELTY.md) compares the updated results with earlier work. Preprints refer to the arXiv versions consulted and may differ from published articles. This selective review leaves questions of priority open.
 
-## 题库与选题
+## Choosing the problem
 
-重新读取 [官方参与说明](https://openrsi.foundation/openrsi-physics/join.txt)、[Founding Collection](https://openrsi.foundation/openrsi-physics/data/commons_founding.json) 的 1,954 条和[带验证程序的问题集](https://openrsi.foundation/openrsi-physics/data/commons.json) 的 85 条。本次选题比较了 16 条初选记录，完整数据库快照留在本地。
+We checked the [participation instructions](https://openrsi.foundation/openrsi-physics/join.txt), 1,954 entries in the [Founding Collection](https://openrsi.foundation/openrsi-physics/data/commons_founding.json) and 85 entries in the [other problem list](https://openrsi.foundation/openrsi-physics/data/commons.json). The shortlist contained 16 entries. The full database snapshots were retained locally.
 
-| 题目 | 判断 |
-|---|---|
-| [PC-116](https://openrsi.foundation/openrsi-physics/#commons/p/PC-116) 暴胀扰动的跨普朗克敏感性 | 早期宇宙和量子初态交叉。可以分离固定模型与模型族的极限，保留解析对照并用单机做精密积分。选用。 |
-| [PC-2763](https://openrsi.foundation/openrsi-physics/#commons/p/PC-2763) 暴胀磁场生成 | 耦合强度、反作用与后续演化都重要。短程模式计算难以单独判定磁场自洽性。 |
-| [PC-3800](https://openrsi.foundation/openrsi-physics/#commons/p/PC-3800) 原初谱局域和振荡特征 | 与本题有联系。若做数据结论还需联合似然、搜索范围校正和窗函数测试。 |
-| PC-115、PC-184、PC-1022 | 非高斯性和圈图是其他方向，未把不同问题的验证方式混用。 |
+| Problem | Assessment |
+| --- | --- |
+| [PC-116](https://openrsi.foundation/openrsi-physics/#commons/p/PC-116) · Trans-Planckian sensitivity | Selected for the connection between inflation and quantum initial states. The fixed-profile and uniform limits can be treated separately, with analytical controls and high-accuracy integration on one machine. |
+| [PC-2763](https://openrsi.foundation/openrsi-physics/#commons/p/PC-2763) · Inflationary magnetogenesis | Coupling strength, backreaction and later evolution affect viability. Short-distance mode evolution alone cannot establish self-consistency. |
+| [PC-3800](https://openrsi.foundation/openrsi-physics/#commons/p/PC-3800) · Localized and oscillatory primordial features | Observational conclusions would require a joint likelihood, a correction for the search range and tests of window functions. |
+| PC-115, PC-184 and PC-1022 | These address non-Gaussianity or loop calculations. Their verification procedures were kept separate. |
 
-[正式题目原文](sources/PC-116.json) 的内部编号为 PC-000116，公开编号 PC-116。状态 partially_resolved，等级 research_frontier，verification 为 expert，没有关联的 files 字段。2026-12-12 用 GitHub 插件检索 OpenRSI-Foundation/physics-commons，未限定开关状态。精确词组 [PC-116](https://github.com/OpenRSI-Foundation/physics-commons/issues?q=%22PC-116%22)、PC-000116、trans-Planckian 和 inflationary perturbations 均未返回索引记录。[原查询记录](sources/github.json) 只说明这次检索的可见结果。其他措辞、未索引提交及题库外研究仍可能存在。
+The [official record](sources/PC-116.json) uses the identifier PC-000116 and the public label PC-116. At selection its status was `partially_resolved`, its tier was `research_frontier` and its verification mode was `expert`. It had no associated `files` field.
 
-## 科学定位
+On 12 December the GitHub search covered open and closed issues in OpenRSI-Foundation/physics-commons. The exact phrases [PC-116](https://github.com/OpenRSI-Foundation/physics-commons/issues?q=%22PC-116%22), PC-000116, trans-Planckian and inflationary perturbations returned no indexed records. The [query log](sources/github.json) also records an unrelated hit on 16 December. Searches can miss different wording, unindexed work and results outside that repository. The subsequent [PC-116 submission](https://github.com/OpenRSI-Foundation/physics-commons/issues/1335) links to the original research snapshot.
 
-- [Martin & Brandenberger, hep-th/0005209](https://arxiv.org/abs/hep-th/0005209)，官方问题来源。比较高动量色散与初始条件对暴胀谱的影响。本文仅处理正频率且两端精确返回标准色散的情形。
-- [Wilson-Ewing, 1612.04551](https://arxiv.org/abs/1612.04551) 与 [Garay、González、Martín-Benito、Neves, PRD 109, 123534 (2024)](https://doi.org/10.1103/PhysRevD.109.123534)，官方综述和进展。后者在混合量子化圈量子宇宙学中检验绝热性。本文不包含反弹背景。
-- [Niemeyer & Parentani, astro-ph/0101451](https://arxiv.org/abs/astro-ph/0101451)，第 2 页式 (6) 及右栏末段。论证中出现小且缓变的绝热参数。本构造的导数振荡越来越快，故与缓变情形相容。
-- [Macher & Parentani, 0804.1920](https://arxiv.org/abs/0804.1920)，讨论低能展开首项与大尺度分离下功率修正的标度。这里的色散在低能区严格无修正，模型族的精细结构随中心频率改变。
-- [Cai et al., 1805.03639](https://arxiv.org/abs/1805.03639)，时变声速引发的共振。共振机制已有先例。这里的调制来自物理动量函数，分辨率尺度由 $d\ln\lambda/d\ln k=\epsilon$ 决定。
-- [Habib、Heitmann、Jungman, astro-ph/0409599](https://arxiv.org/abs/astro-ph/0409599)，[Mastache & Hurtado, 2606.06900](https://arxiv.org/abs/2606.06900)，[Schmidt & Floerchinger, 2611.13871](https://arxiv.org/abs/2611.13871)。散射方法在宇宙学中的先例，涵盖原初谱重建和类比宇宙学的逆问题。本文求正向传输矩阵。傅里叶支撑和对数迹恒等式的推导均在 PROOF.md 给出，未主张散射恒等式本身是新发现。
-- [Aravind、Lorshbough、Paban, 1303.1440](https://arxiv.org/abs/1303.1440)，式 (2.3)。近似常数激发产生 $|\beta|^2 p_{\rm UV}^4/(8\pi^2)$ 的领先能量。此处保留随动量变化的占据数，只在一个共同切片上计正项。
-- [Brandenberger, hep-th/0410223](https://arxiv.org/abs/hep-th/0410223)，[Greene et al., hep-th/0411217](https://arxiv.org/abs/hep-th/0411217)，[Collins & Holman, hep-th/0501158](https://arxiv.org/abs/hep-th/0501158)，[López Nacir & Mazzitelli, 0706.2179](https://arxiv.org/abs/0706.2179)。有效理论的起始时间、初态重整化和完整能动张量会影响反作用判断。预算条件不能当作模型无关的引力禁戒。
-- [Nerval et al., 2606.28310](https://arxiv.org/abs/2606.28310) 和 [Ballardini et al., 2611.34672](https://arxiv.org/abs/2611.34672) 讨论不同数据组合下原初振荡的模板检验。文献给出的观测限制依赖模板和参数范围，不能直接套在本例中心峰高上。
+## How the sources inform the calculation
 
-可能有价值的部分结果是同一组假设下的显式平均界、单个共振的正面积极限，以及给定带内能量条件下光程支撑与峰高之间的最优渐近界。仍应进一步检索其他散射或最优控制文献中的等价定理。
+- [Martin and Brandenberger, hep-th/0005209](https://arxiv.org/abs/hep-th/0005209) compare the effects of high-momentum dispersion and initial conditions on inflationary power. This study restricts the physical frequency to positive values and matches the standard law at both ends of the modified interval.
+- [Wilson-Ewing, 1612.04551](https://arxiv.org/abs/1612.04551) reviews tests of loop quantum cosmology. [Garay, González, Martín-Benito and Neves, Physical Review D 109, 123534 (2024)](https://doi.org/10.1103/PhysRevD.109.123534) test adiabaticity in hybrid loop quantum cosmology. Our power-law background has no bounce.
+- [Niemeyer and Parentani, astro-ph/0101451](https://arxiv.org/abs/astro-ph/0101451), page 2, Eq. (6) and the end of the right column, discuss a small and slowly varying adiabatic parameter. In our sequence the derivative oscillates increasingly rapidly, outside this slow-variation regime.
+- [Macher and Parentani, 0804.1920](https://arxiv.org/abs/0804.1920) relate the leading low-energy correction to the scaling of the power shift at large scale separation. Here the low-energy dispersion is exactly standard and the fine structure of the family varies with the central frequency.
+- [Cai et al., 1805.03639](https://arxiv.org/abs/1805.03639) demonstrate resonance from a time-dependent sound speed. In our calculation the modulation is a function of physical momentum and $d\ln\lambda/d\ln k=\epsilon$ sets the resolution scale.
+- [Habib, Heitmann and Jungman, astro-ph/0409599](https://arxiv.org/abs/astro-ph/0409599), [Mastache and Hurtado, 2606.06900](https://arxiv.org/abs/2606.06900) and [Schmidt and Floerchinger, 2611.13871](https://arxiv.org/abs/2611.13871) apply scattering methods to reconstruction and inverse problems in cosmology and its analogues. This project studies the forward transfer matrix. The [theory note](PROOF.md) derives the Fourier support and logarithmic trace identities for the conventions used here. The identities have established precedents.
+- [Aravind, Lorshbough and Paban, 1303.1440](https://arxiv.org/abs/1303.1440), Eq. (2.3), give the leading energy $|\beta|^2p_{\rm UV}^4/(8\pi^2)$ for nearly constant excitation. We keep the momentum dependence and integrate the positive occupation term on each common time slice.
+- [Brandenberger, hep-th/0410223](https://arxiv.org/abs/hep-th/0410223), [Greene et al., hep-th/0411217](https://arxiv.org/abs/hep-th/0411217), [Collins and Holman, hep-th/0501158](https://arxiv.org/abs/hep-th/0501158) and [López Nacir and Mazzitelli, 0706.2179](https://arxiv.org/abs/0706.2179) discuss the initial time of the effective description, renormalization and the stress tensor. These issues limit the interpretation of a positive occupation budget as a constraint on gravitational backreaction.
+- [Nerval et al., 2606.28310](https://arxiv.org/abs/2606.28310) and [Ballardini et al., 2611.34672](https://arxiv.org/abs/2611.34672) test primordial oscillation templates against different data sets. The limits depend on the templates and parameter ranges and cannot be applied directly to the central peak here.
 
-## 追溯
+The candidate contributions are the explicit averaging bound, the positive limiting signed area for one resonance and the optimal asymptotic peak bound under an occupation budget and an optical support constraint. Equivalent results in scattering or optimal control remain possible.
 
-[获取记录](sources/fulltexts.json) 给出本研究相关文献的下载地址和 PDF 的 SHA-256。检索关键词和元数据来源见 [queries.json](sources/queries.json)。第三方论文全文未再分发。原始题库和完整检索响应留在本地。
+## Source records
+
+The [retrieval log](sources/fulltexts.json) gives download URLs and SHA-256 digests for the PDFs consulted. The [query record](sources/queries.json) identifies search terms and metadata services. The full search responses and database snapshots were retained locally. The repository does not redistribute third-party articles.

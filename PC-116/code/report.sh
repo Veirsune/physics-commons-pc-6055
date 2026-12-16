@@ -1,9 +1,9 @@
 #!/usr/bin/env bash
-set -eu
+set -euo pipefail
 export SOURCE_DATE_EPOCH=1797379200
 cd "$(dirname "$0")/.."
 mkdir -p build
-sed -e 's/<!-- next-page -->/\\newpage/' -e 's|.png)|.pdf){width=99%}|' REPORT.zh.md | pandoc -f markdown-implicit_figures -t latex --wrap=none | sed 's@,height=\\textheight@@g' > build/body.tex
+sed -e 's/<!-- next-page -->/\\newpage/' -e 's|\.png)|.pdf){width=99%}|' REPORT.md | pandoc -f markdown-implicit_figures -t latex --wrap=none | sed 's@,height=\\textheight@@g' > build/body.tex
 for pass in 1 2; do
   xelatex -interaction=nonstopmode -halt-on-error -output-directory=build code/report.tex > build/tex.log
 done
