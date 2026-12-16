@@ -1,0 +1,35 @@
+\documentclass[10pt,a4paper]{article}
+\usepackage[margin=22mm,top=22mm,bottom=21mm,headheight=15pt]{geometry}
+\usepackage{fontspec,amsmath,amssymb,unicode-math,graphicx,booktabs,longtable,array,xcolor,calc,hyperref,fancyhdr,titlesec}
+\setmainfont{Noto Serif CJK SC}
+\setsansfont{Noto Sans CJK SC}
+\setmathfont{Latin Modern Math}
+\XeTeXlinebreaklocale "zh"
+\XeTeXlinebreakskip=0pt plus 0.5pt
+\definecolor{accent}{HTML}{006598}
+\definecolor{ink}{HTML}{202C36}
+\hypersetup{colorlinks=true,urlcolor=accent,pdftitle={PC-116 暴胀的短程色散能留下多大的原初谱信号？}}
+\pagestyle{fancy}
+\fancyhf{}
+\fancyhead[L]{\sffamily\small\color{accent} PC-116\quad /\quad INFLATION}
+\fancyhead[R]{\sffamily\small\color{gray}原初功率谱　·　研究笔记}
+\fancyfoot[L]{\sffamily\footnotesize\color{gray} 2026.12.16　　独立研究初稿}
+\fancyfoot[R]{\sffamily\footnotesize\color{accent}\thepage}
+\renewcommand{\headrulewidth}{0.3pt}
+\titleformat{\section}{\sffamily\bfseries\fontsize{18pt}{23pt}\selectfont\color{ink}}{}{0pt}{}
+\titleformat{\subsection}{\sffamily\bfseries\fontsize{14pt}{18pt}\selectfont\color{accent}}{}{0pt}{}
+\titleformat{\subsubsection}{\sffamily\bfseries\fontsize{11pt}{15pt}\selectfont\color{accent}}{}{0pt}{}
+\titlespacing*{\section}{0pt}{0pt}{6pt}
+\titlespacing*{\subsection}{0pt}{8pt}{4pt}
+\titlespacing*{\subsubsection}{0pt}{6pt}{2pt}
+\setcounter{secnumdepth}{0}
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{6pt}
+\setlength{\emergencystretch}{3em}
+\renewcommand{\arraystretch}{1.1}
+\newcommand{\tightlist}{}
+\begin{document}
+\color{ink}
+\fontsize{11.5pt}{18.5pt}\selectfont
+\input{build/body}
+\end{document}

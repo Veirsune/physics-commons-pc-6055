@@ -1,0 +1,158 @@
+{
+  "act": {
+    "url": "https://inspirehep.net/api/literature?q=find+t+primordial+and+t+features+and+date+%3E+2026-09-01&sort=mostrecent&size=36&fields=titles%2Carxiv_eprints%2Cabstracts%2Cearliest_date%2Cdois",
+    "count": 4
+  },
+  "backscale": {
+    "url": "https://api.openalex.org/works?per_page=12&search=inflation%20backreaction%20narrow%20resonance%20occupation%20speed%20sound%20power%20spectrum%20features%20bound",
+    "saved_hits": 12
+  },
+  "band2": {
+    "url": "https://inspirehep.net/api/literature?q=find+t+features+and+t+bounds+and+t+inflation&sort=mostrecent&size=36&fields=titles%2Carxiv_eprints%2Cabstracts%2Cearliest_date%2Cdois",
+    "count": 0
+  },
+  "bp": {
+    "url": "https://inspirehep.net/api/literature?q=find+t+backreaction+and+t+initial+and+t+states&sort=mostrecent&size=36&fields=titles%2Carxiv_eprints%2Cabstracts%2Cearliest_date%2Cdois",
+    "count": 0
+  },
+  "bw": {
+    "url": "https://inspirehep.net/api/literature?q=find+t+inflation+and+t+excited+and+t+states&sort=mostrecent&size=36&fields=titles%2Carxiv_eprints%2Cabstracts%2Cearliest_date%2Cdois",
+    "count": 6
+  },
+  "cradiab": {
+    "url": "https://api.crossref.org/works?rows=6&query.bibliographic=resonance%20insufficiency%20adiabatic%20conditions%20Tong%20Amin%20criterion%20oscillating",
+    "saved_hits": 6
+  },
+  "crback": {
+    "url": "https://api.crossref.org/works?rows=6&query.bibliographic=inflation%20sharp%20features%20backreaction%20bound%20bandwidth%20excited%20modes%20inflation%20energy%20density%20subhorizon",
+    "saved_hits": 6
+  },
+  "crband": {
+    "url": "https://api.crossref.org/works?rows=6&query.bibliographic=bandlimited%20reproducing%20kernel%20Paley%20Wiener%20sinc%20sampling%20theorem%20evaluation",
+    "saved_hits": 6
+  },
+  "crdirac": {
+    "url": "https://api.crossref.org/works?rows=6&query.bibliographic=inverse%20resonance%20scattering%20massless%20Dirac%20operators%20Mokeev%20Korotyaev%20compact%20support",
+    "saved_hits": 6
+  },
+  "energy": {
+    "url": "https://inspirehep.net/api/literature?q=find+t+trans-planckian+and+t+energy+and+t+back&sort=mostrecent&size=36&fields=titles%2Carxiv_eprints%2Cabstracts%2Cearliest_date%2Cdois",
+    "count": 0
+  },
+  "ent": {
+    "url": "https://inspirehep.net/api/literature?q=find+t+perturbations+and+t+features+and+t+bounds&sort=mostrecent&size=36&fields=titles%2Carxiv_eprints%2Cabstracts%2Cearliest_date%2Cdois",
+    "count": 0
+  },
+  "feature": {
+    "url": "https://inspirehep.net/api/literature?q=find+t+resonance+and+t+inflation+and+t+speed&sort=mostrecent&size=36&fields=titles%2Carxiv_eprints%2Cabstracts%2Cearliest_date%2Cdois",
+    "count": 4
+  },
+  "features2": {
+    "url": "https://api.openalex.org/works?per_page=12&search=bounds%20nonadiabatic%20evolution%20power%20spectrum%20features%20single%20field%20inflation%20perturbativity",
+    "saved_hits": 12
+  },
+  "ft1": {
+    "url": "https://api.openalex.org/works?per_page=12&search=nonlinear%20Fourier%20transform%20SU%281%2C1%29%20Plancherel%20identity%20Hausdorff%20Young%20bounds",
+    "saved_hits": 12
+  },
+  "limits": {
+    "url": "https://inspirehep.net/api/literature?q=find+t+bounds+and+t+primordial+and+t+inflat%2A&sort=mostrecent&size=36&fields=titles%2Carxiv_eprints%2Cabstracts%2Cearliest_date%2Cdois",
+    "count": 1
+  },
+  "narrow": {
+    "url": "https://inspirehep.net/api/literature?q=find+t+narrow+and+t+inflation&sort=mostrecent&size=36&fields=titles%2Carxiv_eprints%2Cabstracts%2Cearliest_date%2Cdois",
+    "count": 0
+  },
+  "nonadiabatic": {
+    "url": "https://inspirehep.net/api/literature?q=find+t+non-adiabatic+and+t+inflation+and+t+spectrum&sort=mostrecent&size=36&fields=titles%2Carxiv_eprints%2Cabstracts%2Cearliest_date%2Cdois",
+    "count": 0
+  },
+  "oaadiab": {
+    "url": "https://api.openalex.org/works?per_page=6&search=resonance%20insufficiency%20adiabatic%20conditions%20Tong%20Amin%20criterion%20oscillating",
+    "saved_hits": 0
+  },
+  "oaback": {
+    "url": "https://api.openalex.org/works?per_page=6&search=inflation%20sharp%20features%20backreaction%20bound%20bandwidth%20excited%20modes%20inflation%20energy%20density%20subhorizon",
+    "saved_hits": 2
+  },
+  "oaband": {
+    "url": "https://api.openalex.org/works?per_page=6&search=bandlimited%20reproducing%20kernel%20Paley%20Wiener%20sinc%20sampling%20theorem%20evaluation",
+    "saved_hits": 6
+  },
+  "oadirac": {
+    "url": "https://api.openalex.org/works?per_page=6&search=inverse%20resonance%20scattering%20massless%20Dirac%20operators%20Mokeev%20Korotyaev%20compact%20support",
+    "saved_hits": 6
+  },
+  "oafilter": {
+    "url": "https://api.openalex.org/works?per_page=6&search=cosmology%20trans-Planckian%20perturbations%20modified%20dispersion%20relation%20oscillatory%20resonance%20inflationary%20spectrum",
+    "saved_hits": 6
+  },
+  "oapw": {
+    "url": "https://api.openalex.org/works?per_page=6&search=nonlinear%20Fourier%20transform%20nonlinear%20Plancherel%20identity%20SU%281%2C1%29%20Dirac%20Paley%20Wiener",
+    "saved_hits": 6
+  },
+  "osc": {
+    "url": "https://inspirehep.net/api/literature?q=find+a+parentani+and+t+dispersion&sort=mostrecent&size=36&fields=titles%2Carxiv_eprints%2Cabstracts%2Cearliest_date%2Cdois",
+    "count": 7
+  },
+  "peaklimit": {
+    "url": "https://inspirehep.net/api/literature?q=find+t+limits+and+t+primordial+and+t+spectrum&sort=mostrecent&size=36&fields=titles%2Carxiv_eprints%2Cabstracts%2Cearliest_date%2Cdois",
+    "count": 2
+  },
+  "peaklimit2": {
+    "url": "https://api.openalex.org/works?per_page=12&search=inflation%20narrow%20peak%20constraint%20amplification%20power%20spectrum%20duration%20single%20field%20lower%20bound%20narrowest",
+    "saved_hits": 12
+  },
+  "peaks": {
+    "url": "https://inspirehep.net/api/literature?q=find+t+narrow+and+t+spectrum&sort=mostrecent&size=36&fields=titles%2Carxiv_eprints%2Cabstracts%2Cearliest_date%2Cdois",
+    "count": 61
+  },
+  "power3": {
+    "url": "https://api.openalex.org/works?per_page=12&search=sharpest%20peak%20inflation%20primordial%20power%20spectrum%20subhorizon%20causality",
+    "saved_hits": 3
+  },
+  "q1": {
+    "url": "https://inspirehep.net/api/literature?q=find+abstract+%22modified+dispersion%22+and+abstract+%22resonance%22+and+abstract+%22inflation%22&sort=mostrecent&size=36&fields=titles%2Carxiv_eprints%2Cabstracts%2Cearliest_date%2Cdois",
+    "count": 0
+  },
+  "q2": {
+    "url": "https://inspirehep.net/api/literature?q=find+abstract+%22backreaction%22+and+abstract+%22excited+states%22+and+abstract+%22inflation%22&sort=mostrecent&size=36&fields=titles%2Carxiv_eprints%2Cabstracts%2Cearliest_date%2Cdois",
+    "count": 0
+  },
+  "q3": {
+    "url": "https://inspirehep.net/api/literature?q=find+t+limits+and+t+inflation+and+t+squeezed&sort=mostrecent&size=36&fields=titles%2Carxiv_eprints%2Cabstracts%2Cearliest_date%2Cdois",
+    "count": 1
+  },
+  "q4": {
+    "url": "https://inspirehep.net/api/literature?q=find+t+bound+and+t+inflation+and+t+feature&sort=mostrecent&size=36&fields=titles%2Carxiv_eprints%2Cabstracts%2Cearliest_date%2Cdois",
+    "count": 0
+  },
+  "q5": {
+    "url": "https://inspirehep.net/api/literature?q=find+t+back-reaction+and+t+trans-planckian&sort=mostrecent&size=36&fields=titles%2Carxiv_eprints%2Cabstracts%2Cearliest_date%2Cdois",
+    "count": 1
+  },
+  "res2": {
+    "url": "https://api.openalex.org/works?per_page=12&search=adiabatic%20approximation%20criterion%20resonance%20traditional%20conditions%20insufficient%20rapid%20oscillations",
+    "saved_hits": 12
+  },
+  "settled": {
+    "url": "https://inspirehep.net/api/literature?q=find+doi+10.1140%2Fepjc%2Fs10052-022-10783-2&sort=mostrecent&size=36&fields=titles%2Carxiv_eprints%2Cabstracts%2Cearliest_date%2Cdois",
+    "count": 1
+  },
+  "sharp": {
+    "url": "https://inspirehep.net/api/literature?q=find+t+sharp+and+t+power+and+t+inflation&sort=mostrecent&size=36&fields=titles%2Carxiv_eprints%2Cabstracts%2Cearliest_date%2Cdois",
+    "count": 1
+  },
+  "sing": {
+    "url": "https://api.openalex.org/works?per_page=12&search=inflation%20trans-Planckian%20resonant%20modified%20dispersion%20relation%20oscillations%20adiabaticity%20violation",
+    "saved_hits": 12
+  },
+  "traces": {
+    "url": "https://inspirehep.net/api/literature?q=find+t+nonlinear+and+t+fourier+and+t+transform+and+t+plancherel&sort=mostrecent&size=36&fields=titles%2Carxiv_eprints%2Cabstracts%2Cearliest_date%2Cdois",
+    "count": 0
+  },
+  "uv0": {
+    "url": "https://inspirehep.net/api/literature?q=find+t+trans-planckian+and+t+inflation+and+date+%3E+2015&sort=mostrecent&size=36&fields=titles%2Carxiv_eprints%2Cabstracts%2Cearliest_date%2Cdois",
+    "count": 18
+  }
+}

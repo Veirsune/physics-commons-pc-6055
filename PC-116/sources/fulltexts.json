@@ -1,0 +1,102 @@
+{
+  "hep-th-0005209": {
+    "url": "https://arxiv.org/pdf/hep-th/0005209",
+    "sha256": "5593a7410cadc8c47f78fb143f28a90e6da6299c120df61c2c3d4f5285312bc7"
+  },
+  "1612.04551": {
+    "url": "https://arxiv.org/pdf/1612.04551",
+    "sha256": "af489c0d6d77ac65268b6041d080ff9b336e4ec5c3b5eb96da8b4cb3ab8bbe57"
+  },
+  "prd24": {
+    "url": "https://eprints.whiterose.ac.uk/id/eprint/222491/1/PhysRevD.109.123534.pdf",
+    "sha256": "e74734fecba9797efa18824616aee03f54c858a449b56da615f122362e918c3f"
+  },
+  "astro-ph-0101451": {
+    "url": "https://arxiv.org/pdf/astro-ph/0101451",
+    "sha256": "ac02559468ff9e1e5494e093545e356843c416334bdea196cb6ad91a981c51a7"
+  },
+  "0804.1920": {
+    "url": "https://arxiv.org/pdf/0804.1920",
+    "sha256": "2aea7f399e171f72b368e97a41420d48a302e59ed344d3feaddacf804a331969"
+  },
+  "1805.03639": {
+    "url": "https://arxiv.org/pdf/1805.03639",
+    "sha256": "197351743225431123d0417aa7d4a7ff11f83038452315ded701a9e80a006621"
+  },
+  "astro-ph-0409599": {
+    "url": "https://arxiv.org/pdf/astro-ph/0409599",
+    "sha256": "86b89be39d98d47c24c04a64a83e166ce27750db6bcdbb7d96db35edb4e7c3e3"
+  },
+  "2606.06900": {
+    "url": "https://arxiv.org/pdf/2606.06900",
+    "sha256": "f50c41a6d03dccb55eea76008a7960176cd4dfc2357b9a1f8126448d82790286"
+  },
+  "2611.13871": {
+    "url": "https://arxiv.org/pdf/2611.13871",
+    "sha256": "19cab1c0a11e038db7547f38b5cda7d7acf198e4d766c54e66ce33d40ad44c04"
+  },
+  "1303.1440": {
+    "url": "https://arxiv.org/pdf/1303.1440",
+    "sha256": "13ec74b7eabee855103123372d60f0df61a253a6ad10524849c3e8b543acdfaa"
+  },
+  "hep-th-0410223": {
+    "url": "https://arxiv.org/pdf/hep-th/0410223",
+    "sha256": "aa927c28486929a48e31c98fc92df684da6e4461c057cd0f5c3927aab98bb2e2"
+  },
+  "hep-th-0411217": {
+    "url": "https://arxiv.org/pdf/hep-th/0411217",
+    "sha256": "6d04ae7dd01da180dc741e131007b74c9df5d587133379143e65036d996edd9c"
+  },
+  "hep-th-0501158": {
+    "url": "https://arxiv.org/pdf/hep-th/0501158",
+    "sha256": "105f8a70956a336545ccf5d7821812db23f5e72365ae03154b5a5863e23082e9"
+  },
+  "0706.2179": {
+    "url": "https://arxiv.org/pdf/0706.2179",
+    "sha256": "6d7413fc126f3acc44a425c94dd36af9ed8559491195f11a3c230386daaffcec"
+  },
+  "2606.28310": {
+    "url": "https://arxiv.org/pdf/2606.28310",
+    "sha256": "2fa11983fce971bd82f2ce70bec2d4c4e2422ef9e37e74877b3c142b48704cbc"
+  },
+  "2611.34672": {
+    "url": "https://arxiv.org/pdf/2611.34672",
+    "sha256": "155ea9ef079a37af2e4bb708fbbb70dd9c7890fdabaef28a878db897c8755620"
+  },
+  "1402.1677": {
+    "url": "https://arxiv.org/pdf/1402.1677",
+    "sha256": "644f5ac9b5a1bc09b21810573ad3497c49fab5a203f761019354adb1688733e9"
+  },
+  "2009.07031": {
+    "url": "https://arxiv.org/pdf/2009.07031",
+    "sha256": "0983d7e63310d1d736a460b05d6bdaa9f66de750ce54a9f5ecd0fddb789d2f7c"
+  },
+  "1703.05557": {
+    "url": "https://arxiv.org/pdf/1703.05557",
+    "sha256": "39699b0f7c27e5f61973af47c185fc4058126dcb51bd9d30ff987111f628e804"
+  },
+  "2203.11548": {
+    "url": "https://arxiv.org/pdf/2203.11548",
+    "sha256": "960406f429397caa8c8c3b97ac7dbf7399477f323dd55940b09b27b5b83d483a"
+  },
+  "2307.03747": {
+    "url": "https://arxiv.org/pdf/2307.03747",
+    "sha256": "a57433308f749681ac325cf016e227d7888fc962ff65659ac6de791779fa23f3"
+  },
+  "1303.1430": {
+    "url": "https://arxiv.org/pdf/1303.1430",
+    "sha256": "aa4c2d1a685e8a5429e750b26a4f81d53644d640452702d16e3fa53ae198afdd"
+  },
+  "2111.14664": {
+    "url": "https://arxiv.org/pdf/2111.14664",
+    "sha256": "49ba812f8723d839dc25e774443bf85616a1135c53d0b61b9330da7fb0d5695c"
+  },
+  "0906.4453": {
+    "url": "https://arxiv.org/pdf/0906.4453",
+    "sha256": "7e401515fdc8fe70bca85875b1321527b0b1588fe5a5f9df5b9500e3e5c9ed08"
+  },
+  "1012.3392": {
+    "url": "https://arxiv.org/pdf/1012.3392",
+    "sha256": "d538fbcc0860d4a08114f8adbd5766d9ee8c4f9f346e36a258089614243f0950"
+  }
+}

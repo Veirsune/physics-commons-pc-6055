@@ -1,0 +1,112 @@
+{
+  "raw_vs_transfer_T": {
+    "value": 4.5421444383464404e-12,
+    "threshold": 1e-09,
+    "passed": true
+  },
+  "raw_vs_transfer_occupation": {
+    "value": 5.801262248361638e-14,
+    "threshold": 2e-10,
+    "passed": true
+  },
+  "direct_flux": {
+    "value": 3.3710811919718253e-12,
+    "threshold": 1e-09,
+    "passed": true
+  },
+  "direct_coordinates": {
+    "value": 1.307407206808194e-14,
+    "threshold": 1e-09,
+    "passed": true
+  },
+  "no_dispersion_T": {
+    "value": 1.1368683772161603e-13,
+    "threshold": 1e-08,
+    "passed": true
+  },
+  "no_dispersion_n": {
+    "value": 5.092529734862364e-27,
+    "threshold": 1e-16,
+    "passed": true
+  },
+  "center_at_largest_N": {
+    "value": 9.83569248269589e-09,
+    "threshold": 5e-08,
+    "passed": true
+  },
+  "step_change_T": {
+    "value": 9.907603626402306e-10,
+    "threshold": 2e-08,
+    "passed": true
+  },
+  "wide_flux_before_normalization": {
+    "value": 2.433730994511052e-11,
+    "threshold": 1e-09,
+    "passed": true
+  },
+  "wide_area_step": {
+    "value": 3.385939792432957e-11,
+    "threshold": 1e-08,
+    "passed": true
+  },
+  "wide_area_quadrature": {
+    "value": 3.249661005184923e-07,
+    "threshold": 1e-06,
+    "passed": true
+  },
+  "log_bin_quadrature": {
+    "value": 4.401654596364324e-10,
+    "threshold": 1e-08,
+    "passed": true
+  },
+  "Jensen_violations": {
+    "value": 0.0,
+    "threshold": 0.5,
+    "passed": true
+  },
+  "area_vs_envelope": {
+    "value": 7.543783141911176e-08,
+    "threshold": 3e-07,
+    "passed": true
+  },
+  "area_detuning_truncation": {
+    "value": 3.9266720430752855e-10,
+    "threshold": 2e-09,
+    "passed": true
+  },
+  "interference_truncation": {
+    "value": 7.352236418706193e-07,
+    "threshold": 2e-06,
+    "passed": true
+  },
+  "reduced_trace_identity": {
+    "value": 5.931734270436806e-12,
+    "threshold": 1e-09,
+    "passed": true
+  },
+  "spectrum_vs_envelope": {
+    "value": 0.0001316312690196053,
+    "threshold": 0.001,
+    "passed": true
+  },
+  "scaled_coefficient": {
+    "value": 5.52720437017179e-06,
+    "threshold": 1e-05,
+    "passed": true
+  },
+  "scaled_cost": {
+    "value": 0.0003121035676517808,
+    "threshold": 0.001,
+    "passed": true
+  },
+  "scaled_quadrature": {
+    "value": 5.334424055258857e-09,
+    "threshold": 1e-07,
+    "passed": true
+  },
+  "fixed_profile_far_off_resonance": {
+    "value": 5.551115123125783e-14,
+    "threshold": 1e-08,
+    "passed": true
+  }
+}

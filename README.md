@@ -1,14 +1,16 @@
 # Project-Suidomi
 
-Cosmology research for [OpenRSI Physics Commons](https://openrsi.foundation/openrsi-physics/#commons). Each directory uses the official problem number.
+A collection of reproducible research on scientific questions across disciplines. Each study starts with a question and brings together the arguments, evidence, limitations and instructions needed to check the result.
 
-| Problem | Research topic | Materials |
+## Research index
+
+| Study | Question | Materials |
 | --- | --- | --- |
-| [PC-6055](./PC-6055/) | Early dark energy and the Hubble cost of improving a distance fit | [Accepted partial result · AI-checked](https://github.com/OpenRSI-Foundation/physics-commons/issues/633#issuecomment-7660589807) |
-| [PC-116](./PC-116/) | Sensitivity of inflationary perturbations to trans-Planckian physics | Problem statement only |
+| [PC-116](./PC-116/) | When can short-distance physics leave a signal in the primordial power spectrum? | [Theory](./PC-116/Theory.pdf) · [中文报告](./PC-116/PC-116.pdf) · [Code](./PC-116/code/) |
+| [PC-6055](./PC-6055/) | How much of a high Hubble constant must be given up to improve a distance fit? | [Accepted partial result · AI-checked](https://github.com/OpenRSI-Foundation/physics-commons/issues/633#issuecomment-7660589807) · [Reviewed snapshot](https://github.com/Veirsune/Project-Suidomi/tree/15cda7a0ecc1f86981ac3ff8faa73fe53dbe09e7) |
 
-## Reproducing PC-6055
+## Using the collection
 
-From the repository root, run `cd PC-6055` and follow the [reproduction instructions](./PC-6055/README.md#reproduce-the-numbers). All paths in that study are relative to `PC-6055/`.
+Start with the README in the study directory. Run commands from that directory, for example `cd PC-116` or `cd PC-6055`. Each study documents its own dependencies and data sources.
 
-[Research note](./PC-6055/README.md) · [Numerical tables](./PC-6055/results/) · [Work log](./PC-6055/log.md) · [OpenRSI submission](https://github.com/OpenRSI-Foundation/physics-commons/issues/633) · [Snapshot reviewed by OpenRSI](https://github.com/Veirsune/Project-Suidomi/tree/15cda7a0ecc1f86981ac3ff8faa73fe53dbe09e7)
+The `PC-` prefix identifies questions from [OpenRSI Physics Commons](https://openrsi.foundation/openrsi-physics/#commons). Other studies can use their own identifiers or descriptive directory names.

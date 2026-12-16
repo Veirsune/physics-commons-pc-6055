@@ -1,0 +1,68 @@
+{
+  "id": "PC-000116",
+  "no": 116,
+  "title": "Sensitivity of inflationary perturbations to trans-Planckian physics",
+  "summary": "When do inflationary fluctuations follow standard predictions versus retaining observable imprints of initial quantum states and physics below the Planck length?",
+  "statement": "If inflation lasts sufficiently long, tracing a mode that seeds today's large-scale structure backward in time can take its physical wavelength below the Planck length. The usual calculation uses quantum field theory on a classical expanding background and prescribes an initial adiabatic state for the modes. Under what conditions on the short-distance dynamics and the initial quantum state do the observable scalar fluctuations approach the usual prediction, and when can their late-time power spectrum retain an observable imprint of this high-energy regime?",
+  "field": "cosmology",
+  "sub": "inflation-and-the-early-universe",
+  "also": [
+    "gravitation",
+    "quantum_physics",
+    "high_energy"
+  ],
+  "tags": [
+    "inflation",
+    "trans-Planckian modes",
+    "effective field theory",
+    "primordial power spectrum",
+    "modified dispersion"
+  ],
+  "type": "computational_prediction",
+  "status": "partially_resolved",
+  "recently_solved": false,
+  "year": 2000,
+  "evidence": "E2",
+  "tier": "research_frontier",
+  "checked": "2026-11-29",
+  "sources": [
+    {
+      "venue": "Physical Review D, published 2001",
+      "year": 2000,
+      "url": "https://arxiv.org:443/pdf/hep-th/0005209",
+      "role": "posed"
+    },
+    {
+      "venue": "Physical Review D",
+      "year": 2024,
+      "url": "https://eprints.whiterose.ac.uk/id/eprint/222491/1/PhysRevD.109.123534.pdf",
+      "role": "progress"
+    },
+    {
+      "title": "Edward Wilson-Ewing, Testing loop quantum cosmology, arXiv:1612.04551 (2016)",
+      "venue": "Comptes Rendus Physique",
+      "year": 2017,
+      "url": "https://arxiv.org/abs/1612.04551",
+      "role": "survey"
+    }
+  ],
+  "verification": "expert",
+  "settled": [
+    {
+      "text": "Garay et al. (2024) analyzed two loop-quantum-cosmology setups with modified short-wavelength dispersion, finding adiabaticity violations for some observable modes in one model while avoiding the trans-Planckian regime in another with fewer inflationary e-folds.",
+      "url": "https://eprints.whiterose.ac.uk/id/eprint/222491/1/PhysRevD.109.123534.pdf",
+      "locator": ""
+    },
+    {
+      "text": "An early-universe effective-theory study derived conditional constraints on high-energy effects by demanding unitary evolution of the degrees of freedom describing observed wavelengths.",
+      "url": "https://link.springer.com/article/10.1140/epjc/s10052-022-10783-2",
+      "locator": ""
+    },
+    {
+      "text": "A November 2026 template search in Planck and BOSS/eBOSS data found only limited global significance for oscillatory features, with physical interpretation depending on the generating model.",
+      "url": "https://inspirehep.net/api/literature/3234012",
+      "locator": ""
+    }
+  ],
+  "still_open": "Establish the conditions on short-distance dynamics and the initial quantum state under which observable inflationary scalar fluctuations approach the standard prediction, and determine when their late-time power spectrum can retain an observable trans-Planckian imprint."
+}

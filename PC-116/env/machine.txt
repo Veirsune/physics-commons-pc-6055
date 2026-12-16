@@ -1,0 +1,12 @@
+PRETTY_NAME="Debian GNU/Linux 13 (trixie)"
+x86_64
+ldd (Debian GLIBC 2.41-12+deb13u4) 2.41
+g++ (Debian 14.2.0-19) 14.2.0
+Python 3.12.14
+OMP_NUM_THREADS=4, OPENBLAS_NUM_THREADS=1
+cpu.max
+400000 100000
+memory.max
+17179869184
+pandoc 3.1.11.1
+XeTeX 3.141592653-2.6-0.999996 (TeX Live 2025/dev/Debian)

@@ -1,0 +1,121 @@
+Collecting contourpy==1.3.3 (from -r env/lock.txt (line 1))
+  Downloading contourpy-1.3.3-cp312-cp312-manylinux_2_27_x86_64.manylinux_2_28_x86_64.whl.metadata (5.5 kB)
+Collecting cycler==0.12.1 (from -r env/lock.txt (line 2))
+  Downloading cycler-0.12.1-py3-none-any.whl.metadata (3.8 kB)
+Collecting fonttools==4.61.1 (from -r env/lock.txt (line 3))
+  Downloading fonttools-4.61.1-cp312-cp312-manylinux1_x86_64.manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_5_x86_64.whl.metadata (114 kB)
+Collecting kiwisolver==1.4.9 (from -r env/lock.txt (line 4))
+  Downloading kiwisolver-1.4.9-cp312-cp312-manylinux2014_x86_64.manylinux_2_17_x86_64.whl.metadata (6.3 kB)
+Collecting matplotlib==3.10.8 (from -r env/lock.txt (line 5))
+  Downloading matplotlib-3.10.8-cp312-cp312-manylinux2014_x86_64.manylinux_2_17_x86_64.whl.metadata (52 kB)
+Collecting numpy==2.3.5 (from -r env/lock.txt (line 6))
+  Downloading numpy-2.3.5-cp312-cp312-manylinux_2_27_x86_64.manylinux_2_28_x86_64.whl.metadata (62 kB)
+Collecting packaging==26.3 (from -r env/lock.txt (line 7))
+  Downloading packaging-26.3-py3-none-any.whl.metadata (3.5 kB)
+Collecting pillow==13.0.0 (from -r env/lock.txt (line 8))
+  Downloading pillow-13.0.0-cp312-cp312-manylinux_2_27_x86_64.manylinux_2_28_x86_64.whl.metadata (9.1 kB)
+Collecting pyparsing==3.3.2 (from -r env/lock.txt (line 9))
+  Downloading pyparsing-3.3.2-py3-none-any.whl.metadata (5.8 kB)
+Collecting python-dateutil==4.0.0 (from -r env/lock.txt (line 10))
+  Downloading python_dateutil-4.0.0-py3-none-any.whl.metadata (7.3 kB)
+Collecting scipy==1.17.0 (from -r env/lock.txt (line 11))
+  Downloading scipy-1.17.0-cp312-cp312-manylinux_2_27_x86_64.manylinux_2_28_x86_64.whl.metadata (62 kB)
+Collecting tzdata==2026.6 (from -r env/lock.txt (line 12))
+  Downloading tzdata-2026.6-py2.py3-none-any.whl.metadata (1.4 kB)
+Downloading contourpy-1.3.3-cp312-cp312-manylinux_2_27_x86_64.manylinux_2_28_x86_64.whl (362 kB)
+Downloading cycler-0.12.1-py3-none-any.whl (8.3 kB)
+Downloading fonttools-4.61.1-cp312-cp312-manylinux1_x86_64.manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_5_x86_64.whl (5.0 MB)
+   ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 5.0/5.0 MB 31.8 MB/s eta 0:00:00
+Downloading kiwisolver-1.4.9-cp312-cp312-manylinux2014_x86_64.manylinux_2_17_x86_64.whl (1.5 MB)
+   ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 1.5/1.5 MB 23.2 MB/s eta 0:00:00
+Downloading matplotlib-3.10.8-cp312-cp312-manylinux2014_x86_64.manylinux_2_17_x86_64.whl (8.7 MB)
+   ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 8.7/8.7 MB 32.7 MB/s eta 0:00:00
+Downloading numpy-2.3.5-cp312-cp312-manylinux_2_27_x86_64.manylinux_2_28_x86_64.whl (16.6 MB)
+   ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 16.6/16.6 MB 29.8 MB/s eta 0:00:00
+Downloading packaging-26.3-py3-none-any.whl (129 kB)
+Downloading pillow-13.0.0-cp312-cp312-manylinux_2_27_x86_64.manylinux_2_28_x86_64.whl (7.1 MB)
+   ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 7.1/7.1 MB 33.4 MB/s eta 0:00:00
+Downloading pyparsing-3.3.2-py3-none-any.whl (122 kB)
+Downloading python_dateutil-4.0.0-py3-none-any.whl (92 kB)
+Downloading scipy-1.17.0-cp312-cp312-manylinux_2_27_x86_64.manylinux_2_28_x86_64.whl (35.0 MB)
+   ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 35.0/35.0 MB 32.5 MB/s eta 0:00:00
+Downloading tzdata-2026.6-py2.py3-none-any.whl (348 kB)
+Installing collected packages: tzdata, pyparsing, pillow, packaging, numpy, kiwisolver, fonttools, cycler, scipy, python-dateutil, contourpy, matplotlib
+Successfully installed contourpy-1.3.3 cycler-0.12.1 fonttools-4.61.1 kiwisolver-1.4.9 matplotlib-3.10.8 numpy-2.3.5 packaging-26.3 pillow-13.0.0 pyparsing-3.3.2 python-dateutil-4.0.0 scipy-1.17.0 tzdata-2026.6
+No broken requirements found.
+log bins 3.8877577319999546
+area [10, 0.2, 15.707963267948966, np.float64(0.025346070252988465), np.float64(0.0016135809474870243), np.float64(0.023612196674834805)] 4.4625079299999015
+area [10, -0.2, 15.707963267948966, np.float64(0.021878323221684065), np.float64(0.001392817314917288), np.float64(0.023612196722853612)] 4.471017171999847
+area [20, 0.2, 31.41592653589793, np.float64(0.02352678969704536), np.float64(0.0007488809750736487), np.float64(0.023591444211177898)] 4.486742308999965
+area [20, -0.2, 31.41592653589793, np.float64(0.023656098724371334), np.float64(0.0007529970092507156), np.float64(0.023591444210463757)] 4.49944233899987
+area [40, 0.2, 62.83185307179586, np.float64(0.023577316811283257), np.float64(0.0003752446515359374), np.float64(0.023585284938865407)] 4.524165756999992
+area [40, -0.2, 62.83185307179586, np.float64(0.023593253066407954), np.float64(0.0003754982849136843), np.float64(0.023585284938809778)] 4.5485856629998125
+area [80, 0.2, 125.66370614359172, np.float64(0.023582733704298753), np.float64(0.0001876654320329495), np.float64(0.023583726671864792)] 4.656835830999853
+area [80, -0.2, 125.66370614359172, np.float64(0.023584719639461287), np.float64(0.00018768123560283838), np.float64(0.023583726671862634)] 4.7463618029999
+area [160, 0.2, 251.32741228718345, np.float64(0.023583212633167268), np.float64(9.383462161389509e-05), np.float64(0.02358333665900867)] 5.111962276999975
+area [160, -0.2, 251.32741228718345, np.float64(0.023583460684872416), np.float64(9.383560858027051e-05), np.float64(0.023583336659008615)] 5.472888835999811
+area [326, 0.2, 512.0796025351362, np.float64(0.02358328207216033), np.float64(4.605393762104041e-05), np.float64(0.02358323796370572)] 7.300751266999896
+area [326, -0.2, 512.0796025351362, np.float64(0.023583193855292728), np.float64(4.60537653492546e-05), np.float64(0.023583237963705726)] 9.451971925999942
+limit [96, 3072, np.float64(0.02358320663432891), np.float64(0.023583941857970782), np.float64(0.011780972445029993), np.float64(4.3298697960381105e-14)]
+scaled 10 [np.float64(0.03171972197337541), np.float64(0.03163057659125811), np.float64(0.009678388486210429), 0.08, np.float64(7.568287819365027e-10)]
+scaled 20 [np.float64(0.03169368532466716), np.float64(0.03163057659125811), np.float64(0.019243135400713998), 0.08, np.float64(1.4293907238394077e-09)]
+scaled 40 [np.float64(0.031675220012129704), np.float64(0.03163057659125811), np.float64(0.03779078921151019), 0.08, np.float64(2.2488599940584386e-09)]
+scaled 80 [np.float64(0.031662145952866), np.float64(0.03163057659125811), np.float64(0.07043146822205953), 0.08, np.float64(9.77284586589633e-10)]
+scaled 160 [np.float64(0.03165289797517007), np.float64(0.03163057659125811), np.float64(0.10817832751732998), 0.08, np.float64(2.0746631912427205e-09)]
+scaled 326 [np.float64(0.03164621281923765), np.float64(0.03163057659125811), np.float64(0.10151012282111387), 0.08, np.float64(5.334424055258857e-09)]
+scaled 652 [np.float64(0.031641632194457016), np.float64(0.03163057659125811), np.float64(0.08511357800303526), 0.08, np.float64(1.2750593636479124e-10)]
+scaled 1304 [np.float64(0.03163839359819009), np.float64(0.03163057659125811), np.float64(0.08125506582454758), 0.08, np.float64(1.0885181644937347e-12)]
+scaled 2608 [np.float64(0.031636103795628284), np.float64(0.03163057659125811), np.float64(0.08031210356765178), 0.08, np.float64(5.800915303666443e-14)]
+10 0.0 0.0 [np.float64(0.9999999999998965), np.float64(1.849300458577583e-30), np.float64(-1.021405182655144e-13), np.float64(0.0), 2366]
+10 0.2 0.0 [np.float64(1.105179414801263), np.float64(0.00250680596474641), np.float64(-1.3167245072054357e-13), np.float64(1.91744460693124e-15), 2486]
+10 -0.2 1.15 [np.float64(1.0907189833307998), np.float64(0.0021145997197072773), np.float64(-1.4599432773820809e-13), np.float64(1.4725577411528753e-15), 2546]
+40 0.2 -2.5 [np.float64(1.0254693296799653), np.float64(0.001063440070383464), np.float64(-4.2787995369053533e-13), np.float64(3.2679078920036478e-15), 9302]
+40 -0.2 0.0 [np.float64(0.9048380711188109), np.float64(0.0025023789524672357), np.float64(-4.3809400551708677e-13), np.float64(8.141909088464712e-15), 9470]
+40 0.2 5.3 [np.float64(0.9916499875048642), np.float64(1.831236463553999e-05), np.float64(-4.565237077258644e-13), np.float64(3.451341199654869e-15), 9854]
+160 0.2 0.6 [np.float64(0.9823150400225739), np.float64(0.002387209612523342), np.float64(-1.670774629758398e-12), np.float64(4.885178713658898e-15), 37706]
+326 0.2 0.0 [np.float64(1.1051709259951807), np.float64(0.0025020884677978508), np.float64(-3.3676395005954873e-12), np.float64(2.5673930773354215e-15), 76694]
+326 -0.2 -0.8 [np.float64(1.0753026811299187), np.float64(0.002300319010643654), np.float64(-3.3710811919718253e-12), np.float64(1.307407206808194e-14), 76634]
+raw_vs_transfer_T PASS 4.5421444383464404e-12
+raw_vs_transfer_occupation PASS 5.801262248361638e-14
+direct_flux PASS 3.3710811919718253e-12
+direct_coordinates PASS 1.307407206808194e-14
+no_dispersion_T PASS 1.1368683772161603e-13
+no_dispersion_n PASS 5.092529734862364e-27
+center_at_largest_N PASS 9.83569248269589e-09
+step_change_T PASS 9.907603626402306e-10
+wide_flux_before_normalization PASS 2.433730994511052e-11
+wide_area_step PASS 3.385939792432957e-11
+wide_area_quadrature PASS 3.249661005184923e-07
+log_bin_quadrature PASS 4.401654596364324e-10
+Jensen_violations PASS 0.0
+area_vs_envelope PASS 7.543783141911176e-08
+area_detuning_truncation PASS 3.9266720430752855e-10
+interference_truncation PASS 7.352236418706193e-07
+reduced_trace_identity PASS 5.931734270436806e-12
+spectrum_vs_envelope PASS 0.0001316312690196053
+scaled_coefficient PASS 5.52720437017179e-06
+scaled_cost PASS 0.0003121035676517808
+scaled_quadrature PASS 5.334424055258857e-09
+fixed_profile_far_off_resonance PASS 5.551115123125783e-14
+80 single Y-N 0.61657  B 0.075005441  centered 0.0716108778  delta 1.03e-06  log 0.0750055069  last1.5 0.0749766591 0.0
+80 moving Y-N 0.61657  B 0.0102528976  centered 0.0097888765  delta 1.4e-07  log 0.0102529066  last1.5 0.0102489633 0.1
+160 single Y-N 1.03694  B 0.136749338  centered 0.121577544  delta 1.68e-07  log 0.136749314  last1.5 0.136749176 0.1
+160 moving Y-N 1.03694  B 0.0186930062  centered 0.0166190916  delta 2.3e-08  log 0.0186930029  last1.5 0.0186929841 0.2
+326 single Y-N 1.61441  B 0.226732248  centered 0.178693722  delta 3.07e-10  log 0.22673224  last1.5 0.226732244 0.4
+326 moving Y-N 1.61441  B 0.0309932589  centered 0.0244266125  delta 4.2e-11  log 0.0309932578  last1.5 0.0309932583 0.6
+326 fixed Y-N 1.61446  B 4.57884397  centered 3.6087553  delta 6.35e-09  log 4.57884381  last1.5 4.57884389 0.7
+652 single Y-N 2.23903  B 0.325183296  centered 0.224582721  delta 8.95e-08  log 0.325183311  last1.5 0.325183305 1.4
+652 moving Y-N 2.23903  B 0.0444510674  centered 0.0306994295  delta 1.22e-08  log 0.0444510694  last1.5 0.0444510686 2.1
+1304 single Y-N 2.85538  B 0.413811333  centered 0.255091319  delta 6.62e-08  log 0.413811361  last1.5 0.41381134 4.5
+1304 moving Y-N 2.85538  B 0.0565661152  centered 0.0348698157  delta 9.05e-09  log 0.056566119  last1.5 0.0565661161 7.0
+2608 single Y-N 3.42321  B 0.480659354  centered 0.272859571  delta 1.38e-08  log 0.480659354  last1.5 0.480659356 17.3
+2608 moving Y-N 3.42321  B 0.0657039343  centered 0.0372986548  delta 1.89e-09  log 0.0657039342  last1.5 0.0657039346 28.2
+slices_flux PASS 1.5143331033584673e-11
+slices_nested_mesh PASS 1.0266059733837762e-06
+slices_reintegrated_log_p PASS 1.6528523705261478e-07
+slices_fresh_modes_last_1p5 PASS 2.8781872060290592e-05
+slices_center_match PASS 0.0
+slices_cost_scaling PASS 2.1759100743423687e-06
+slices_prefactor PASS 1.1102230246251565e-16
+slices_fixed_width_budget_counterexample PASS 0.0
+Completed. See results/checks.json

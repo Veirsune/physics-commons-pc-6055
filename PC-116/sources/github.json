@@ -1,0 +1,30 @@
+{
+  "repo": "OpenRSI-Foundation/physics-commons",
+  "date": "2026-12-12",
+  "queries": [
+    [
+      "\"PC-116\"",
+      []
+    ],
+    [
+      "\"PC-000116\"",
+      []
+    ],
+    [
+      "\"trans-Planckian\"",
+      []
+    ],
+    [
+      "\"inflationary perturbations\"",
+      []
+    ]
+  ],
+  "repeat_2026_12_16": {
+    "query": "\"PC-116\"",
+    "returned": [
+      1153
+    ],
+    "relevant": [],
+    "note": "The sole hit concerned PC-431 and issue 116."
+  }
+}
